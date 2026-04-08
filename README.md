@@ -52,3 +52,12 @@ Results are saved as:
 
 MIT
 
+Install dependencies: pip install requests beautifulsoup4
+Create a new repo on github.com
+Run these commands in your project folder:
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git push -u origin main
